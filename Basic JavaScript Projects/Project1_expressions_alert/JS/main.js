@@ -1,2 +1,1 @@
-var a="the admin said:\"this page can't be accessed\"";
-window.alert(a);
+document.write("Hello World! "+ "welcome to my web page");
