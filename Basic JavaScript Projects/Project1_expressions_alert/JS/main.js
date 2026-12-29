@@ -1,2 +1,2 @@
 var a="this is a string";
-document.write(a);
+window.alert(a);
